@@ -172,6 +172,40 @@ button:hover {
     letter-spacing 0.3s ease;
  } /* I love hover so much */
 
+
+
+.button2{
+    margin-right: auto;
+    margin-left: auto;
+    width: fit-content;
+    background: linear-gradient(to right, #050b2c, #1e00a1);
+    color: var(--primary-color);
+    border: var(--border);
+    border-radius: 40px;
+    padding: 20px 20px;
+    font-size: 2rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease; 
+    margin-top: 2vh;
+    letter-spacing: normal;
+    transition:
+    all 0.3s ease}
+.button2 a{
+    color: var(--primary-color);
+    text-decoration: none;
+}
+.button2:hover{
+    background: linear-gradient(to right, #2c2605, #a19600);
+    color: #ffecd5;
+    letter-spacing: 0.3rem;
+    border: 7px solid #a07200;
+
+    transition:
+    all 0.3s ease
+ } /* I love hover so much */
+
+
+
 @media (min-width: 1024px) {
     img {
         max-width: 50%;
@@ -229,5 +263,10 @@ button:hover {
     }
     .cardname p{
         font-size: 1.5rem;
-    }   
+    }
+    .button2{
+        font-size: 3rem;
+        margin-right:auto;
+        margin-left:auto;
+    }
 }
